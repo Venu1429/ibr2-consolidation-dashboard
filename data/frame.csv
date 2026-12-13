@@ -1,0 +1,432 @@
+﻿Country,Index,Ticker,Company,Sector as listed,s232 regime,Status,Exposure direction,Also listed in,Why this regime
+Australia,ASX200,ALQ,ALS,Industrials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,ALK,Alkane Resources,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,ALX,Atlas Arteria,Industrials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,AIA,Auckland International Airport Limited,Industrials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,AZJ,Aurizon,Industrials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,ASB,Austal,Industrials,aerospace,Control,,,"Investigated under Section 232, no duty imposed"
+Australia,ASX200,BHP,BHP,Materials,none,Control,,JSETOP40 (South Africa),Outside the Section 232 covered product lines
+Australia,ASX200,BGL,Bellevue Gold,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,BSL,BlueScope,Materials,steel,Treated,"Producer, protected",,Ships product inside a Section 232 covered line
+Australia,ASX200,BXB,Brambles,Industrials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,CMM,Capricorn Metals,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,CSC,Capstone Copper,Materials,copper,Treated,"Producer, protected",,Ships product inside a Section 232 covered line
+Australia,ASX200,CYL,Catalyst Metals,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,CIA,Champion Iron,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,CWY,Cleanaway,Industrials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,DBI,Dalrymple Bay Infrastructure,Industrials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,DRR,Deterra Royalties,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,DOW,Downer Group,Industrials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,DRO,Droneshield,Industrials,uas,Treated,"User, cost",,Outside the Section 232 covered product lines
+Australia,ASX200,DNL,Dyno Nobel,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,EOS,Electro Optic Systems Holdings,Industrials,aerospace,Control,,,"Investigated under Section 232, no duty imposed"
+Australia,ASX200,EMR,Emerald Resources,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,EVN,Evolution Mining,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,FBU,Fletcher Building,Industrials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,FMG,Fortescue,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,FRW,Freightways Group,Industrials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,GMD,Genesis Minerals,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,GGP,Greatland Resources,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,IGO,IGO,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,IMD,IMDEX,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,ILU,Iluka Resources,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,JHX,James Hardie,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,LTR,Liontown Resources,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,LYC,Lynas Rare Earths,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,MIN,Mineral Resources,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,MND,Monadelphous Group,Industrials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,NWH,NRW Holdings,Industrials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,NIC,Nickel Industries,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,NST,Northern Star Resources,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,OBM,Ora Banda Mining,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,ORI,Orica,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,ORA,Orora,Materials,aluminium,Treated,"User, cost",,Ships product inside a Section 232 covered line
+Australia,ASX200,PLS,PLS Group,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,PRN,Perenti,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,PRU,Perseus Mining,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,PDI,Predictive Discovery,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,QAN,Qantas,Industrials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,QUB,Qube Holdings,Industrials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,RMS,Ramelius Resources,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,RDX,Redox,Industrials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,REH,Reece Group,Industrials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,RRL,Regis Resources,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,RWC,Reliance Worldwide Corporation,Industrials,copper,Treated,"User, cost",,Ships product inside a Section 232 covered line
+Australia,ASX200,RSG,Resolute Mining,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,RIO,Rio Tinto,Materials,none,Control,,FTSE100 (United Kingdom),Outside the Section 232 covered product lines
+Australia,ASX200,SGH,SGH,Industrials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,SFR,Sandfire Resources,Materials,copper,Treated,"Producer, protected",,Ships product inside a Section 232 covered line
+Australia,ASX200,SGM,Sims Metal,Materials,steel,Treated,"Producer, protected",,Ships product inside a Section 232 covered line
+Australia,ASX200,S32,South32,Materials,aluminium,Treated,"Producer, protected",,Ships product inside a Section 232 covered line
+Australia,ASX200,SMR,Stanmore Resources,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,TCL,Transurban,Industrials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,VAU,Vault Minerals,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,VNT,Ventia Services Group,Industrials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,VGN,Virgin Australia Holdings,Industrials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,WAF,West African Resources,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,WGX,Westgold Resources,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,YAL,Yancoal Australia,Materials,none,Control,,,Outside the Section 232 covered product lines
+Australia,ASX200,ZIM,Zimplats Holdings,Materials,none,Control,,,Outside the Section 232 covered product lines
+India,NIFTY50,ADANIENT,Adani Enterprises,Metals & Mining,none,Control,,,Outside the Section 232 covered product lines
+India,NIFTY50,BEL,Bharat Electronics,Capital Goods,aerospace,Control,,,"Investigated under Section 232, no duty imposed"
+India,NIFTY50,GRASIM,Grasim Industries,Construction Materials,none,Control,,,Outside the Section 232 covered product lines
+India,NIFTY50,HINDALCO,Hindalco Industries,Metals & Mining,aluminium,Treated,"Producer, protected",,Ships product inside a Section 232 covered line
+India,NIFTY50,JSWSTEEL,JSW Steel,Metals & Mining,steel,Treated,"Producer, protected",,Ships product inside a Section 232 covered line
+India,NIFTY50,LT,Larsen & Toubro,Construction,none,Control,,,Outside the Section 232 covered product lines
+India,NIFTY50,TATASTEEL,Tata Steel,Metals & Mining,steel,Treated,"Producer, protected",,Ships product inside a Section 232 covered line
+India,NIFTY50,ULTRACEMCO,UltraTech Cement,Construction Materials,none,Control,,,Outside the Section 232 covered product lines
+India,NIFTYNEXT50,ABB,ABB India,Capital Goods,none,Control,,,Outside the Section 232 covered product lines
+India,NIFTYNEXT50,AMBUJACEM,Ambuja Cements,Construction Materials,none,Control,,,Outside the Section 232 covered product lines
+India,NIFTYNEXT50,CGPOWER,CG Power and Industrial Solutions,Capital Goods,none,Control,,,Outside the Section 232 covered product lines
+India,NIFTYNEXT50,CUMMINSIND,Cummins India,Capital Goods,none,Control,,,Outside the Section 232 covered product lines
+India,NIFTYNEXT50,HAL,Hindustan Aeronautics,Capital Goods,aerospace,Control,,,"Investigated under Section 232, no duty imposed"
+India,NIFTYNEXT50,HINDZINC,Hindustan Zinc,Metals & Mining,none,Control,,,Outside the Section 232 covered product lines
+India,NIFTYNEXT50,JINDALSTEL,Jindal Steel,Metals & Mining,steel,Treated,"Producer, protected",,Ships product inside a Section 232 covered line
+India,NIFTYNEXT50,MAZDOCK,Mazagon Dock Shipbuilders,Capital Goods,aerospace,Control,,,"Investigated under Section 232, no duty imposed"
+India,NIFTYNEXT50,PIDILITIND,Pidilite Industries,Chemicals,none,Control,,,Outside the Section 232 covered product lines
+India,NIFTYNEXT50,SHREECEM,Shree Cement,Construction Materials,none,Control,,,Outside the Section 232 covered product lines
+India,NIFTYNEXT50,SIEMENS,Siemens,Capital Goods,none,Control,,,Outside the Section 232 covered product lines
+India,NIFTYNEXT50,ENRIN,Siemens Energy,Capital Goods,none,Control,,,Outside the Section 232 covered product lines
+India,NIFTYNEXT50,SOLARINDS,Solar Industries,Chemicals,none,Control,,,Outside the Section 232 covered product lines
+India,NIFTYNEXT50,VEDL,Vedanta,Metals & Mining,aluminium,Treated,"Producer, protected",,Ships product inside a Section 232 covered line
+South Africa,JSETOP40,,Anglo American,Mining,none,Control,,,Outside the Section 232 covered product lines
+South Africa,JSETOP40,,Anglogold Ashanti,Mining,none,Control,,,Outside the Section 232 covered product lines
+South Africa,JSETOP40,,Exxaro,Mining,none,Control,,,Outside the Section 232 covered product lines
+South Africa,JSETOP40,,Glencore,Mining,copper,Treated,"Producer, protected",FTSE100 (United Kingdom),Ships product inside a Section 232 covered line
+South Africa,JSETOP40,,Gold Fields,Mining,none,Control,,,Outside the Section 232 covered product lines
+South Africa,JSETOP40,,Implats,Mining,none,Control,,,Outside the Section 232 covered product lines
+South Africa,JSETOP40,,Mondi,Paper,none,Control,,,Outside the Section 232 covered product lines
+South Africa,JSETOP40,,Northam Platinum,Mining,none,Control,,,Outside the Section 232 covered product lines
+South Africa,JSETOP40,,Sasol,Chemicals,none,Control,,,Outside the Section 232 covered product lines
+South Africa,JSETOP40,,Valterra Platinum,Mining,none,Control,,,Outside the Section 232 covered product lines
+United Kingdom,FTSE100,AAL,Anglo American plc,Mining,none,Control,,,Outside the Section 232 covered product lines
+United Kingdom,FTSE100,ANTO,Antofagasta plc,Mining,none,Control,,,Outside the Section 232 covered product lines
+United Kingdom,FTSE100,BA,BAE Systems,Aerospace & defence,aerospace,Control,,,"Investigated under Section 232, no duty imposed"
+United Kingdom,FTSE100,BAB,Babcock International,Aerospace & defence,aerospace,Control,,,"Investigated under Section 232, no duty imposed"
+United Kingdom,FTSE100,BNZL,Bunzl,Support services,none,Control,,,Outside the Section 232 covered product lines
+United Kingdom,FTSE100,CPG,Compass Group,Support services,none,Control,,,Outside the Section 232 covered product lines
+United Kingdom,FTSE100,CRDA,Croda International,Chemicals,none,Control,,,Outside the Section 232 covered product lines
+United Kingdom,FTSE100,DCC,DCC Energy,Support services,none,Control,,,Outside the Section 232 covered product lines
+United Kingdom,FTSE100,DPLM,Diploma,Industrial Support services,none,Control,,,Outside the Section 232 covered product lines
+United Kingdom,FTSE100,EDV,Endeavour Mining,Mining,none,Control,,,Outside the Section 232 covered product lines
+United Kingdom,FTSE100,EXPN,Experian,Support services,none,Control,,,Outside the Section 232 covered product lines
+United Kingdom,FTSE100,FRES,Fresnillo plc,Mining,none,Control,,,Outside the Section 232 covered product lines
+United Kingdom,FTSE100,HLMA,Halma plc,Electronic equipment & parts,none,Control,,,Outside the Section 232 covered product lines
+United Kingdom,FTSE100,HWDN,Howdens Joinery,Homebuilding & construction supplies,none,Control,,,Outside the Section 232 covered product lines
+United Kingdom,FTSE100,IMI,IMI,Industrial engineering,none,Control,,,Outside the Section 232 covered product lines
+United Kingdom,FTSE100,ITRK,Intertek,Support services,none,Control,,,Outside the Section 232 covered product lines
+United Kingdom,FTSE100,MRO,Melrose Industries,Aerospace & defence,aerospace,Control,,,"Investigated under Section 232, no duty imposed"
+United Kingdom,FTSE100,RTO,Rentokil Initial,Support services,none,Control,,,Outside the Section 232 covered product lines
+United Kingdom,FTSE100,RR,Rolls-Royce Holdings,Aerospace & defence,aerospace,Control,,,"Investigated under Section 232, no duty imposed"
+United Kingdom,FTSE100,SMIN,Smiths Group,General industrials,none,Control,,,Outside the Section 232 covered product lines
+United Kingdom,FTSE100,SPX,Spirax Group,Industrial engineering,none,Control,,,Outside the Section 232 covered product lines
+United Kingdom,FTSE100,WEIR,Weir,Industrial goods and services,none,Control,,,Outside the Section 232 covered product lines
+United States,S&P 500,MMM,3M,Industrial Conglomerates,steel,Treated,"User, cost",,Mixed portfolio; steel/aluminium derivative dominant.
+United States,S&P 500,AOS,A. O. Smith,Building Products,steel,Treated,"User, cost",,Steel and aluminium derivative lines; some HVAC at the 15% tier.
+United States,S&P 500,APD,Air Products,Industrial Gases,none,Control,,,Not covered.
+United States,S&P 500,ALB,Albemarle Corporation,Specialty Chemicals,none,Control,,,Industrial chemicals investigation reported but not confirmed.
+United States,S&P 500,ALLE,Allegion,Building Products,steel,Treated,"User, cost",,Steel and aluminium derivative lines; some HVAC at the 15% tier.
+United States,S&P 500,AMCR,Amcor,Paper & Plastic Packaging Products & Materials,none,Control,,ASX200 (Australia),Not covered.
+United States,S&P 500,AME,Ametek,Electrical Components & Equipment,steel,Treated,"User, cost",,Steel/aluminium derivatives; Annex III grid equipment floor.
+United States,S&P 500,ADP,Automatic Data Processing,Human Resource & Employment Services,none,Control,,,Service.
+United States,S&P 500,AVY,Avery Dennison,Paper & Plastic Packaging Products & Materials,none,Control,,,Not covered.
+United States,S&P 500,AXON,Axon Enterprise,Aerospace & Defense,aerospace,Control,,,"Investigated, no duty. Control group."
+United States,S&P 500,BALL,Ball Corporation,"Metal, Glass & Plastic Containers",aluminium,Treated,"User, cost",,Aluminium can stock is the dominant input.
+United States,S&P 500,BE,Bloom Energy,Electrical Components & Equipment,steel,Treated,"User, cost",,Steel/aluminium derivatives; Annex III grid equipment floor.
+United States,S&P 500,BA,Boeing,Aerospace & Defense,aerospace,Control,,,"Investigated, no duty. Control group."
+United States,S&P 500,BR,Broadridge Financial Solutions,Data Processing & Outsourced Services,none,Control,,,Service.
+United States,S&P 500,CHRW,C.H. Robinson,Air Freight & Logistics,none,Control,,,Service. No goods tariff exposure.
+United States,S&P 500,CF,CF Industries,Fertilizers & Agricultural Chemicals,none,Control,,,Not covered.
+United States,S&P 500,CRH,CRH plc,Construction Materials,none,Control,,,Aggregates and cement not covered.
+United States,S&P 500,CSX,CSX Corporation,Rail Transportation,none,Control,,,Service.
+United States,S&P 500,CARR,Carrier Global,Building Products,steel,Treated,"User, cost",,Steel and aluminium derivative lines; some HVAC at the 15% tier.
+United States,S&P 500,CAT,Caterpillar Inc.,Construction Machinery & Heavy Transportation Equipment,mhdv,Treated,"User, cost",,Heavy vehicles 25% from Nov 2025; also steel derivative.
+United States,S&P 500,CTAS,Cintas,Diversified Support Services,none,Control,,,Service.
+United States,S&P 500,FIX,Comfort Systems USA,Construction & Engineering,none,Control,,,Service. Input cost exposure only.
+United States,S&P 500,CPRT,Copart,Diversified Support Services,none,Control,,,Service.
+United States,S&P 500,CTVA,Corteva,Fertilizers & Agricultural Chemicals,none,Control,,S&P MidCap 400 (United States),Not covered.
+United States,S&P 500,CMI,Cummins,Construction Machinery & Heavy Transportation Equipment,mhdv,Treated,"User, cost",,Heavy vehicles 25% from Nov 2025; also steel derivative.
+United States,S&P 500,DE,Deere & Company,Agricultural & Farm Machinery,steel,Treated,"User, cost",,Steel-intensive; 15% tier on some lines from Jun 2026.
+United States,S&P 500,DAL,Delta Air Lines,Passenger Airlines,none,Control,,,Service.
+United States,S&P 500,DOV,Dover Corporation,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P 500,DOW,Dow Inc.,Commodity Chemicals,none,Control,,,Industrial chemicals investigation reported but not confirmed.
+United States,S&P 500,DD,DuPont,Industrial Conglomerates,steel,Treated,"User, cost",,Mixed portfolio; steel/aluminium derivative dominant.
+United States,S&P 500,ETN,Eaton Corporation,Electrical Components & Equipment,steel,Treated,"User, cost",,Steel/aluminium derivatives; Annex III grid equipment floor.
+United States,S&P 500,ECL,Ecolab,Specialty Chemicals,none,Control,,,Industrial chemicals investigation reported but not confirmed.
+United States,S&P 500,EME,Emcor,Construction & Engineering,none,Control,,,Service. Input cost exposure only.
+United States,S&P 500,EMR,Emerson Electric,Electrical Components & Equipment,steel,Treated,"User, cost",,Steel/aluminium derivatives; Annex III grid equipment floor.
+United States,S&P 500,EFX,Equifax,Research & Consulting Services,none,Control,,,Service.
+United States,S&P 500,EXPD,Expeditors International,Air Freight & Logistics,none,Control,,,Service. No goods tariff exposure.
+United States,S&P 500,FAST,Fastenal,Trading Companies & Distributors,steel,Treated,"User, cost",,Distributes covered metal products; passes tariff through.
+United States,S&P 500,FDX,FedEx,Air Freight & Logistics,none,Control,,,Service. No goods tariff exposure.
+United States,S&P 500,FDXF,FedEx Freight,Cargo Ground Transportation,none,Control,,,Service.
+United States,S&P 500,FERG,Ferguson Enterprises,Trading Companies & Distributors,steel,Treated,"User, cost",,Distributes covered metal products; passes tariff through.
+United States,S&P 500,FTV,Fortive,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P 500,FCX,Freeport-McMoRan,Copper,copper,Treated,"Producer, protected",,"Direct copper regime, 50% from Aug 2025."
+United States,S&P 500,GE,GE Aerospace,Aerospace & Defense,aerospace,Control,,,"Investigated, no duty. Control group."
+United States,S&P 500,GEV,GE Vernova,Heavy Electrical Equipment,steel,Treated,"User, cost",,Steel/aluminium derivatives; Annex III grid equipment floor.
+United States,S&P 500,GNRC,Generac,Heavy Electrical Equipment,steel,Treated,"User, cost",,Steel/aluminium derivatives; Annex III grid equipment floor.
+United States,S&P 500,GD,General Dynamics,Aerospace & Defense,aerospace,Control,,,"Investigated, no duty. Control group."
+United States,S&P 500,HONA,Honeywell Aerospace,Aerospace & Defense,aerospace,Control,,,"Investigated, no duty. Control group."
+United States,S&P 500,HON,Honeywell Technologies,Industrial Conglomerates,steel,Treated,"User, cost",,Mixed portfolio; steel/aluminium derivative dominant.
+United States,S&P 500,HWM,Howmet Aerospace,Aerospace & Defense,aerospace,Control,,,"Investigated, no duty. Control group."
+United States,S&P 500,HUBB,Hubbell Incorporated,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P 500,HII,Huntington Ingalls Industries,Aerospace & Defense,aerospace,Control,,,"Investigated, no duty. Control group."
+United States,S&P 500,IEX,IDEX Corporation,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P 500,ITW,Illinois Tool Works,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P 500,IR,Ingersoll Rand,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P 500,IFF,International Flavors & Fragrances,Specialty Chemicals,none,Control,,,Industrial chemicals investigation reported but not confirmed.
+United States,S&P 500,IP,International Paper,Paper & Plastic Packaging Products & Materials,none,Control,,,Not covered.
+United States,S&P 500,JBHT,J.B. Hunt,Cargo Ground Transportation,none,Control,,,Service.
+United States,S&P 500,J,Jacobs Solutions,Construction & Engineering,none,Control,,,Service. Input cost exposure only.
+United States,S&P 500,JCI,Johnson Controls,Building Products,steel,Treated,"User, cost",,Steel and aluminium derivative lines; some HVAC at the 15% tier.
+United States,S&P 500,LHX,L3Harris,Aerospace & Defense,aerospace,Control,,,"Investigated, no duty. Control group."
+United States,S&P 500,LDOS,Leidos,Diversified Support Services,none,Control,,,Service.
+United States,S&P 500,LII,Lennox International,Building Products,steel,Treated,"User, cost",,Steel and aluminium derivative lines; some HVAC at the 15% tier.
+United States,S&P 500,LIN,Linde plc,Industrial Gases,none,Control,,,Not covered.
+United States,S&P 500,LMT,Lockheed Martin,Aerospace & Defense,aerospace,Control,,,"Investigated, no duty. Control group."
+United States,S&P 500,LYB,LyondellBasell,Specialty Chemicals,none,Control,,,Industrial chemicals investigation reported but not confirmed.
+United States,S&P 500,MLM,Martin Marietta Materials,Construction Materials,none,Control,,,Aggregates and cement not covered.
+United States,S&P 500,MAS,Masco,Building Products,steel,Treated,"User, cost",,Steel and aluminium derivative lines; some HVAC at the 15% tier.
+United States,S&P 500,MOS,Mosaic Company (The),Fertilizers & Agricultural Chemicals,none,Control,,,Not covered.
+United States,S&P 500,NEM,Newmont,Gold,none,Control,,ASX200 (Australia),Not covered.
+United States,S&P 500,NDSN,Nordson Corporation,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P 500,NSC,Norfolk Southern,Rail Transportation,none,Control,,,Service.
+United States,S&P 500,NOC,Northrop Grumman,Aerospace & Defense,aerospace,Control,,,"Investigated, no duty. Control group."
+United States,S&P 500,NUE,Nucor,Steel,steel,Treated,"Producer, protected",,"Direct steel regime, 50% from Jun 2025."
+United States,S&P 500,ODFL,Old Dominion,Cargo Ground Transportation,none,Control,,,Service.
+United States,S&P 500,OTIS,Otis Worldwide,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P 500,PPG,PPG Industries,Specialty Chemicals,none,Control,,,Industrial chemicals investigation reported but not confirmed.
+United States,S&P 500,PCAR,Paccar,Construction Machinery & Heavy Transportation Equipment,mhdv,Treated,"User, cost",,Heavy vehicles 25% from Nov 2025; also steel derivative.
+United States,S&P 500,PKG,Packaging Corporation of America,Paper & Plastic Packaging Products & Materials,none,Control,,,Not covered.
+United States,S&P 500,PH,Parker Hannifin,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P 500,PAYX,Paychex,Human Resource & Employment Services,none,Control,,,Service.
+United States,S&P 500,PNR,Pentair,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P 500,PWR,Quanta Services,Construction & Engineering,none,Control,,,Service. Input cost exposure only.
+United States,S&P 500,RTX,RTX Corporation,Aerospace & Defense,aerospace,Control,,,"Investigated, no duty. Control group."
+United States,S&P 500,RSG,Republic Services,Environmental & Facilities Services,none,Control,,,Service.
+United States,S&P 500,ROK,Rockwell Automation,Electrical Components & Equipment,steel,Treated,"User, cost",,Steel/aluminium derivatives; Annex III grid equipment floor.
+United States,S&P 500,ROL,"Rollins, Inc.",Environmental & Facilities Services,none,Control,,,Service.
+United States,S&P 500,SHW,Sherwin-Williams,Specialty Chemicals,none,Control,,,Industrial chemicals investigation reported but not confirmed.
+United States,S&P 500,SW,Smurfit Westrock,Paper & Plastic Packaging Products & Materials,none,Control,,,Not covered.
+United States,S&P 500,SNA,Snap-on,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P 500,LUV,Southwest Airlines,Passenger Airlines,none,Control,,,Service.
+United States,S&P 500,SWK,Stanley Black & Decker,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P 500,STLD,Steel Dynamics,Steel,steel,Treated,"Producer, protected",,"Direct steel regime, 50% from Jun 2025."
+United States,S&P 500,TXT,Textron,Aerospace & Defense,aerospace,Control,,,"Investigated, no duty. Control group."
+United States,S&P 500,TT,Trane Technologies,Building Products,steel,Treated,"User, cost",,Steel and aluminium derivative lines; some HVAC at the 15% tier.
+United States,S&P 500,TDG,TransDigm Group,Aerospace & Defense,aerospace,Control,,,"Investigated, no duty. Control group."
+United States,S&P 500,UBER,Uber,Passenger Ground Transportation,none,Control,,,Service.
+United States,S&P 500,UNP,Union Pacific Corporation,Rail Transportation,none,Control,,,Service.
+United States,S&P 500,UAL,United Airlines Holdings,Passenger Airlines,none,Control,,,Service.
+United States,S&P 500,UPS,United Parcel Service,Air Freight & Logistics,none,Control,,,Service. No goods tariff exposure.
+United States,S&P 500,URI,United Rentals,Trading Companies & Distributors,steel,Treated,"User, cost",,Distributes covered metal products; passes tariff through.
+United States,S&P 500,VLTO,Veralto,Environmental & Facilities Services,none,Control,,,Service.
+United States,S&P 500,VRSK,Verisk Analytics,Research & Consulting Services,none,Control,,,Service.
+United States,S&P 500,VRT,Vertiv,Electrical Components & Equipment,steel,Treated,"User, cost",,Steel/aluminium derivatives; Annex III grid equipment floor.
+United States,S&P 500,VMC,Vulcan Materials Company,Construction Materials,none,Control,,,Aggregates and cement not covered.
+United States,S&P 500,GWW,W. W. Grainger,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P 500,WAB,Wabtec,Construction Machinery & Heavy Transportation Equipment,mhdv,Treated,"User, cost",,Heavy vehicles 25% from Nov 2025; also steel derivative.
+United States,S&P 500,WM,Waste Management,Environmental & Facilities Services,none,Control,,,Service.
+United States,S&P 500,XYL,Xylem Inc.,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P MidCap 400,AAON,AAON,Building Products,steel,Treated,"User, cost",,Steel and aluminium derivative lines; some HVAC at the 15% tier.
+United States,S&P MidCap 400,ACM,AECOM,Construction & Engineering,none,Control,,,Service. Input cost exposure only.
+United States,S&P MidCap 400,AGCO,AGCO,Agricultural & Farm Machinery,steel,Treated,"User, cost",,Steel-intensive; 15% tier on some lines from Jun 2026.
+United States,S&P MidCap 400,APG,APi Group,Construction & Engineering,none,Control,,,Service. Input cost exposure only.
+United States,S&P MidCap 400,ATI,ATI Inc.,Aerospace & Defense,aerospace,Control,,,"Investigated, no duty. Control group."
+United States,S&P MidCap 400,AYI,Acuity Brands,Electrical Components & Equipment,steel,Treated,"User, cost",,Steel/aluminium derivatives; Annex III grid equipment floor.
+United States,S&P MidCap 400,WMS,Advanced Drainage Systems,Building Products,steel,Treated,"User, cost",,Steel and aluminium derivative lines; some HVAC at the 15% tier.
+United States,S&P MidCap 400,AVAV,AeroVironment,Aerospace & Defense,aerospace,Control,,,"Investigated, no duty. Control group."
+United States,S&P MidCap 400,ALK,Alaska Air Group,Passenger Airlines,none,Control,,,Service.
+United States,S&P MidCap 400,AA,Alcoa,Aluminum,aluminium,Treated,"Producer, protected",ASX200 (Australia),Primary aluminium producer. Directly covered.
+United States,S&P MidCap 400,ALSN,Allison Transmission,Construction Machinery & Heavy Transportation Equipment,mhdv,Treated,"User, cost",,Heavy vehicles 25% from Nov 2025; also steel derivative.
+United States,S&P MidCap 400,AAL,American Airlines Group,Passenger Airlines,none,Control,,,Service.
+United States,S&P MidCap 400,AIT,Applied Industrial Technologies,Trading Companies & Distributors,steel,Treated,"User, cost",,Distributes covered metal products; passes tariff through.
+United States,S&P MidCap 400,ATR,AptarGroup,"Metal, Glass & Plastic Containers",aluminium,Treated,"User, cost",,Aluminium can stock is the dominant input.
+United States,S&P MidCap 400,ASH,Ashland Global,Diversified Chemicals,none,Control,,,Not covered by any Section 232 action.
+United States,S&P MidCap 400,AVNT,Avient,Specialty Chemicals,none,Control,,,Industrial chemicals investigation reported but not confirmed.
+United States,S&P MidCap 400,CAR,Avis Budget Group,Passenger Ground Transportation,none,Control,,,Service.
+United States,S&P MidCap 400,AXTA,Axalta,Specialty Chemicals,none,Control,,,Industrial chemicals investigation reported but not confirmed.
+United States,S&P MidCap 400,BWXT,BWX Technologies,Aerospace & Defense,aerospace,Control,,,"Investigated, no duty. Control group."
+United States,S&P MidCap 400,BAH,Booz Allen Hamilton,Research & Consulting Services,none,Control,,,Service.
+United States,S&P MidCap 400,BCO,Brink's,Security & Alarm Services,none,Control,,,Service.
+United States,S&P MidCap 400,CACI,CACI International,Diversified Support Services,none,Control,,,Service.
+United States,S&P MidCap 400,CNH,CNH Industrial,Agricultural & Farm Machinery,steel,Treated,"User, cost",,Steel-intensive; 15% tier on some lines from Jun 2026.
+United States,S&P MidCap 400,CBT,Cabot Corp,Diversified Chemicals,none,Control,,,Not covered by any Section 232 action.
+United States,S&P MidCap 400,CSL,Carlisle Companies,Industrial Conglomerates,steel,Treated,"User, cost",,Mixed portfolio; steel/aluminium derivative dominant.
+United States,S&P MidCap 400,CRS,Carpenter Technology,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P MidCap 400,CLH,Clean Harbors,Environmental & Facilities Services,none,Control,,,Service.
+United States,S&P MidCap 400,CLF,Cleveland-Cliffs,Steel,steel,Treated,"Producer, protected",,"Direct steel regime, 50% from Jun 2025."
+United States,S&P MidCap 400,CDE,Coeur Mining,Gold,none,Control,,,Not covered.
+United States,S&P MidCap 400,CMC,Commercial Metals,Steel,steel,Treated,"Producer, protected",,"Direct steel regime, 50% from Jun 2025."
+United States,S&P MidCap 400,CNM,Core & Main,Trading Companies & Distributors,steel,Treated,"User, cost",,Distributes covered metal products; passes tariff through.
+United States,S&P MidCap 400,CR,Crane,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P MidCap 400,CCK,Crown Holdings,Paper & Plastic Packaging Products & Materials,none,Control,,,Not covered.
+United States,S&P MidCap 400,CW,Curtiss-Wright,Aerospace & Defense,aerospace,Control,,,"Investigated, no duty. Control group."
+United States,S&P MidCap 400,DCI,Donaldson Company,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P MidCap 400,DY,Dycom Industries,Construction & Engineering,none,Control,,,Service. Input cost exposure only.
+United States,S&P MidCap 400,ESAB,ESAB,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P MidCap 400,EXLS,EXL Service,Data Processing & Outsourced Services,none,Control,,,Service.
+United States,S&P MidCap 400,EXP,Eagle Materials,Construction Materials,none,Control,,,Aggregates and cement not covered.
+United States,S&P MidCap 400,ENS,EnerSys,Electrical Components & Equipment,steel,Treated,"User, cost",,Steel/aluminium derivatives; Annex III grid equipment floor.
+United States,S&P MidCap 400,EXPO,"Exponent, Inc.",Research & Consulting Services,none,Control,,,Service.
+United States,S&P MidCap 400,FCN,FTI Consulting,Research & Consulting Services,none,Control,,,Service.
+United States,S&P MidCap 400,FLS,Flowserve,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P MidCap 400,FLR,Fluor,Construction & Engineering,none,Control,,,Service. Input cost exposure only.
+United States,S&P MidCap 400,FBIN,Fortune Brands Innovations,Building Products,steel,Treated,"User, cost",,Steel and aluminium derivative lines; some HVAC at the 15% tier.
+United States,S&P MidCap 400,GATX,GATX,Construction Machinery & Heavy Transportation Equipment,mhdv,Treated,"User, cost",,Heavy vehicles 25% from Nov 2025; also steel derivative.
+United States,S&P MidCap 400,GXO,GXO Logistics,Air Freight & Logistics,none,Control,,,Service. No goods tariff exposure.
+United States,S&P MidCap 400,G,Genpact,Data Processing & Outsourced Services,none,Control,,,Service.
+United States,S&P MidCap 400,GGG,Graco Inc.,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P MidCap 400,GPK,Graphic Packaging,Paper & Plastic Packaging Products & Materials,none,Control,,,Not covered.
+United States,S&P MidCap 400,GEF,"Greif, Inc.","Metal, Glass & Plastic Containers",aluminium,Treated,"User, cost",,Aluminium can stock is the dominant input.
+United States,S&P MidCap 400,HL,Hecla Mining,Silver,none,Control,,,"Precious metal ore, not covered."
+United States,S&P MidCap 400,HXL,Hexcel,Aerospace & Defense,aerospace,Control,,,"Investigated, no duty. Control group."
+United States,S&P MidCap 400,IESC,IES Holdings,Construction & Engineering,none,Control,,,Service. Input cost exposure only.
+United States,S&P MidCap 400,ITT,ITT Inc.,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P MidCap 400,KBR,"KBR, Inc.",Diversified Support Services,none,Control,,,Service.
+United States,S&P MidCap 400,KEX,Kirby Corporation,Marine Transportation,none,Control,,,Service.
+United States,S&P MidCap 400,KNF,Knife River Corporation,Construction Materials,none,Control,,,Aggregates and cement not covered.
+United States,S&P MidCap 400,KNX,Knight-Swift,Cargo Ground Transportation,none,Control,,,Service.
+United States,S&P MidCap 400,KTOS,Kratos Defense & Security Solutions,Aerospace & Defense,aerospace,Control,,,"Investigated, no duty. Control group."
+United States,S&P MidCap 400,LSTR,Landstar System,Cargo Ground Transportation,none,Control,,,Service.
+United States,S&P MidCap 400,LECO,Lincoln Electric,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P MidCap 400,LPX,Louisiana-Pacific,Building Products,steel,Treated,"User, cost",,Steel and aluminium derivative lines; some HVAC at the 15% tier.
+United States,S&P MidCap 400,MP,MP Materials,Diversified Metals & Mining,none,Control,,,"Ships ore and concentrate (HS 26), outside the covered metal-article lines."
+United States,S&P MidCap 400,MSA,MSA Safety,Office Services & Supplies,none,Control,,,Not covered.
+United States,S&P MidCap 400,MSM,MSC Industrial Direct,Trading Companies & Distributors,steel,Treated,"User, cost",,Distributes covered metal products; passes tariff through.
+United States,S&P MidCap 400,MTZ,MasTec,Construction & Engineering,none,Control,,,Service. Input cost exposure only.
+United States,S&P MidCap 400,MMS,Maximus Inc.,Data Processing & Outsourced Services,none,Control,,,Service.
+United States,S&P MidCap 400,MIDD,Middleby,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P MidCap 400,MOG.A,Moog Inc.,Aerospace & Defense,aerospace,Control,,,"Investigated, no duty. Control group."
+United States,S&P MidCap 400,MLI,Mueller Industries,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P MidCap 400,NEU,NewMarket Corporation,Specialty Chemicals,none,Control,,,Industrial chemicals investigation reported but not confirmed.
+United States,S&P MidCap 400,NXT,Nextpower,Electrical Components & Equipment,steel,Treated,"User, cost",,Steel/aluminium derivatives; Annex III grid equipment floor.
+United States,S&P MidCap 400,OSK,Oshkosh,Construction Machinery & Heavy Transportation Equipment,mhdv,Treated,"User, cost",,Heavy vehicles 25% from Nov 2025; also steel derivative.
+United States,S&P MidCap 400,OC,Owens Corning,Building Products,steel,Treated,"User, cost",,Steel and aluminium derivative lines; some HVAC at the 15% tier.
+United States,S&P MidCap 400,PSN,Parsons Corporation,Aerospace & Defense,aerospace,Control,,,"Investigated, no duty. Control group."
+United States,S&P MidCap 400,PCTY,Paylocity,Human Resource & Employment Services,none,Control,,,Service.
+United States,S&P MidCap 400,RBA,RB Global,Diversified Support Services,none,Control,,,Service.
+United States,S&P MidCap 400,RBC,RBC Bearings,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P MidCap 400,RPM,RPM International,Specialty Chemicals,none,Control,,,Industrial chemicals investigation reported but not confirmed.
+United States,S&P MidCap 400,RRX,Regal Rexnord,Electrical Components & Equipment,steel,Treated,"User, cost",,Steel/aluminium derivatives; Annex III grid equipment floor.
+United States,S&P MidCap 400,RS,"Reliance, Inc.",Steel,steel,Treated,"Producer, protected",,"Direct steel regime, 50% from Jun 2025."
+United States,S&P MidCap 400,RGLD,Royal Gold,Gold,none,Control,,,Not covered.
+United States,S&P MidCap 400,R,Ryder,Cargo Ground Transportation,none,Control,,,Service.
+United States,S&P MidCap 400,SPXC,SPX Technologies,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P MidCap 400,SAIA,Saia,Cargo Ground Transportation,none,Control,,,Service.
+United States,S&P MidCap 400,SAIC,Science Applications Intl Corp,Diversified Support Services,none,Control,,,Service.
+United States,S&P MidCap 400,SMG,Scotts Miracle-Gro Company,Fertilizers & Agricultural Chemicals,none,Control,,,Not covered.
+United States,S&P MidCap 400,ST,Sensata Technologies,Electrical Components & Equipment,steel,Treated,"User, cost",,Steel/aluminium derivatives; Annex III grid equipment floor.
+United States,S&P MidCap 400,SLGN,Silgan Holdings,"Metal, Glass & Plastic Containers",aluminium,Treated,"User, cost",,Aluminium can stock is the dominant input.
+United States,S&P MidCap 400,SSD,Simpson Manufacturing,Building Products,steel,Treated,"User, cost",,Steel and aluminium derivative lines; some HVAC at the 15% tier.
+United States,S&P MidCap 400,SOLS,Solstice Advanced Materials,Specialty Chemicals,none,Control,,,Industrial chemicals investigation reported but not confirmed.
+United States,S&P MidCap 400,SON,Sonoco,Paper & Plastic Packaging Products & Materials,none,Control,,,Not covered.
+United States,S&P MidCap 400,SARO,StandardAero,Aerospace & Defense,aerospace,Control,,,"Investigated, no duty. Control group."
+United States,S&P MidCap 400,STRL,Sterling Infrastructure,Construction & Engineering,none,Control,,,Service. Input cost exposure only.
+United States,S&P MidCap 400,TEX,Terex,Construction Machinery & Heavy Transportation Equipment,mhdv,Treated,"User, cost",,Heavy vehicles 25% from Nov 2025; also steel derivative.
+United States,S&P MidCap 400,TTEK,Tetra Tech,Construction & Engineering,none,Control,,,Service. Input cost exposure only.
+United States,S&P MidCap 400,TKR,Timken,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P MidCap 400,TTC,Toro,Agricultural & Farm Machinery,steel,Treated,"User, cost",,Steel-intensive; 15% tier on some lines from Jun 2026.
+United States,S&P MidCap 400,TRU,TransUnion,Research & Consulting Services,none,Control,,,Service.
+United States,S&P MidCap 400,TREX,Trex,Building Products,steel,Treated,"User, cost",,Steel and aluminium derivative lines; some HVAC at the 15% tier.
+United States,S&P MidCap 400,UFPI,UFP Industries,Building Products,steel,Treated,"User, cost",,Steel and aluminium derivative lines; some HVAC at the 15% tier.
+United States,S&P MidCap 400,ULS,UL Solutions,Research & Consulting Services,none,Control,,,Service.
+United States,S&P MidCap 400,VMI,Valmont Industries,Industrial Machinery & Supplies & Components,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+United States,S&P MidCap 400,VICR,Vicor Corporation,Electrical Components & Equipment,steel,Treated,"User, cost",,Steel/aluminium derivatives; Annex III grid equipment floor.
+United States,S&P MidCap 400,WCC,WESCO International,Trading Companies & Distributors,steel,Treated,"User, cost",,Distributes covered metal products; passes tariff through.
+United States,S&P MidCap 400,WSO,Watsco,Trading Companies & Distributors,steel,Treated,"User, cost",,Distributes covered metal products; passes tariff through.
+United States,S&P MidCap 400,WTS,Watts Water Technologies,Building Products,steel,Treated,"User, cost",,Steel and aluminium derivative lines; some HVAC at the 15% tier.
+United States,S&P MidCap 400,WLK,Westlake Corporation,Specialty Chemicals,none,Control,,,Industrial chemicals investigation reported but not confirmed.
+United States,S&P MidCap 400,WWD,"Woodward, Inc.",Electrical Components & Equipment,steel,Treated,"User, cost",,Steel/aluminium derivatives; Annex III grid equipment floor.
+United States,S&P MidCap 400,XPO,"XPO, Inc.",Cargo Ground Transportation,none,Control,,,Service.
+United States,S&P MidCap 400,NVT,nVent Electric plc,Electrical Components & Equipment,steel,Treated,"User, cost",,Steel/aluminium derivatives; Annex III grid equipment floor.
+Netherlands,DAX,AIR,Airbus,Aerospace & Defence,aerospace,Control,,CAC 40,"Investigated under Section 232, no duty imposed"
+Germany,DAX,BAS,BASF,Chemicals,none,Control,,,Chemicals not covered by any Section 232 action.
+Germany,DAX,BNR,Brenntag,Distribution,none,Control,,,"Distributes chemicals, not covered metal products."
+Germany,DAX,DTG,Daimler Truck,Automotive (heavy trucks),mhdv,Treated,"User, cost",,Heavy trucks 25% from Nov 2025; also steel derivative.
+Germany,DAX,DHL,Deutsche Post (DHL Group),Logistics,none,Control,,,Service. No goods tariff exposure.
+Germany,DAX,G1A,GEA Group,Mechanical Engineering,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+Germany,DAX,HEI,Heidelberg Materials,Construction Materials,none,Control,,,Aggregates and cement not covered.
+Germany,DAX,MTX,MTU Aero Engines,Aerospace & Defence,aerospace,Control,,,"Investigated under Section 232, no duty imposed"
+Germany,DAX,RHM,Rheinmetall,Aerospace & Defence,aerospace,Control,,,"Investigated under Section 232, no duty imposed"
+Germany,DAX,SIE,Siemens,Industrials,steel,Treated,"User, cost",,Industrial conglomerate; steel/aluminium derivative dominant.
+Germany,DAX,ENR,Siemens Energy,Energy technology,steel,Treated,"User, cost",,Grid equipment and turbines: steel/aluminium derivatives (Annex III).
+Germany,DAX,SY1,Symrise,Chemicals,none,Control,,,Chemicals not covered by any Section 232 action.
+France,CAC 40,AI,Air Liquide,Basic Materials,none,Control,,,Industrial gases not covered.
+Luxembourg,CAC 40,MT,ArcelorMittal,Basic Materials,steel,Treated,"Producer, protected",AEX; IBEX 35,"Direct steel regime, 50% from Jun 2025."
+France,CAC 40,EN,Bouygues,Industrials,none,Control,,,Service. Input cost exposure only.
+France,CAC 40,BVI,Bureau Veritas,Industrials,none,Control,,,Service. No goods tariff exposure.
+France,CAC 40,FGR,Eiffage,Industrials,none,Control,,,Service. Input cost exposure only.
+France,CAC 40,LR,Legrand,Industrials,steel,Treated,"User, cost",,Electrical equipment: steel/aluminium derivatives.
+France,CAC 40,ML,Michelin,Industrials,autoparts,Treated,"Producer, protected",,Tyres are listed automobile parts (25% from May 2025).
+France,CAC 40,SAF,Safran,Industrials,aerospace,Control,,,"Investigated under Section 232, no duty imposed"
+France,CAC 40,SGO,Saint-Gobain,Industrials,none,Control,,,"Glass, gypsum and insulation: not covered metal lines."
+France,CAC 40,SU,Schneider Electric,Industrials,steel,Treated,"User, cost",,Electrical equipment: steel/aluminium derivatives.
+France,CAC 40,HO,Thales,Industrials,aerospace,Control,,,"Investigated under Section 232, no duty imposed"
+France,CAC 40,VIE,Veolia,Industrials,none,Control,,,Service. No goods tariff exposure.
+France,CAC 40,DG,Vinci,Industrials,none,Control,,,Service. Input cost exposure only.
+Italy,FTSE MIB,AVIO,Avio,Aerospace,aerospace,Control,,,"Investigated under Section 232, no duty imposed"
+Italy,FTSE MIB,BZU,Buzzi,Construction and Materials,none,Control,,,Aggregates and cement not covered.
+Italy,FTSE MIB,FCT,Fincantieri,Shipbuilding,none,Control,,,Ships not covered; steel input cost only.
+Italy,FTSE MIB,LDO,Leonardo,Industrial Goods and Services,aerospace,Control,,,"Investigated under Section 232, no duty imposed"
+Italy,FTSE MIB,NEXI,Nexi,Industrial Goods and Services,none,Control,,,Service. No goods tariff exposure.
+Italy,FTSE MIB,PRY,Prysmian,Industrial Goods and Services,copper,Treated,"User, cost",,Cable maker buying copper rod and wire; copper derivatives 50% from Aug 2025.
+Spain,IBEX 35,ACS,ACS,Construction,none,Control,,,Service. Input cost exposure only.
+Spain,IBEX 35,ACX,Acerinox,Steel,steel,Treated,"Producer, protected",,"Direct steel regime, 50% from Jun 2025."
+Spain,IBEX 35,ANA,Acciona,Construction,none,Control,,,Service. Input cost exposure only.
+Spain,IBEX 35,AENA,Aena,Aviation,none,Control,,,Service. No goods tariff exposure.
+Netherlands,IBEX 35,FER,Ferrovial,Infrastructure,none,Control,,,Service. Input cost exposure only.
+Spain,IBEX 35,IAG,International Airlines Group,Aviation,none,Control,,,Service. No goods tariff exposure.
+Spain,IBEX 35,LOG,Logista,Logistics,none,Control,,,Service. No goods tariff exposure.
+Netherlands,AEX,ADYEN,Adyen,Industrials,none,Control,,,Service. No goods tariff exposure.
+Netherlands,AEX,AKZA,AkzoNobel,Basic Materials,none,Control,,,Paints and coatings not covered.
+Netherlands,AEX,IMCD,IMCD,Basic Materials,none,Control,,,"Distributes chemicals, not covered metal products."
+Netherlands,AEX,RAND,Randstad,Industrials,none,Control,,,Service. No goods tariff exposure.
+Switzerland,OMXS30,ABB,ABB,Industrials,steel,Treated,"User, cost",,Electrical equipment: steel/aluminium derivatives.
+Sweden,OMXS30,ADDT B,Addtech,Industrials,none,Control,,,Distributes technical components; not covered metal products.
+Sweden,OMXS30,ALFA,Alfa Laval,Industrials,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+Sweden,OMXS30,ASSA B,Assa Abloy,Industrials,steel,Treated,"User, cost",,Locks and doors: steel/aluminium derivative lines.
+Sweden,OMXS30,ATCO A,Atlas Copco,Industrials,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+Sweden,OMXS30,BOL,Boliden,Materials,copper,Treated,"Producer, protected",,Ships copper (concentrate and metal) inside the copper regime.
+Sweden,OMXS30,EPI A,Epiroc,Industrials,mhdv,Treated,"User, cost",,Mining and construction equipment; heavy vehicles and steel derivatives.
+Sweden,OMXS30,LIFCO B,Lifco,Industrials,steel,Treated,"User, cost",,Industrial conglomerate; steel/aluminium derivative dominant.
+Sweden,OMXS30,NIBE B,NIBE Industrier,Industrials,steel,Treated,"User, cost",,Heating and HVAC: steel/aluminium derivative lines.
+Sweden,OMXS30,SAAB B,Saab,Industrials,aerospace,Control,,,"Investigated under Section 232, no duty imposed"
+Sweden,OMXS30,SAND,Sandvik,Industrials,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+Sweden,OMXS30,SCA B,SCA,Materials,lumber,Treated,"Producer, protected",,Sawn softwood timber covered (10% from Oct 2025).
+Sweden,OMXS30,SKA B,Skanska,Industrials,none,Control,,,Service. Input cost exposure only.
+Sweden,OMXS30,SKF B,SKF,Industrials,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+Sweden,OMXS30,VOLV B,Volvo,Industrials,mhdv,Treated,"User, cost",,Heavy trucks 25% from Nov 2025; also steel derivative.
+Finland,OMXH25,HIAB,Hiab,Industrials,mhdv,Treated,"User, cost",,Truck-mounted load handling; heavy vehicle parts and steel derivatives.
+Finland,OMXH25,HUH1V,Huhtamäki,Industrials,none,Control,,,Paper and plastic packaging not covered.
+Finland,OMXH25,KALMAR,Kalmar,Industrials,mhdv,Treated,"User, cost",,Heavy cargo-handling vehicles; heavy vehicles and steel derivatives.
+Finland,OMXH25,KEMIRA,Kemira,Materials,none,Control,,,Chemicals not covered by any Section 232 action.
+Finland,OMXH25,KNEBV,KONE,Industrials,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+Finland,OMXH25,KCR,Konecranes,Industrials,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+Finland,OMXH25,METSO,Metso,Industrials,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+Finland,OMXH25,OUT1V,Outokumpu,Materials,steel,Treated,"Producer, protected",,"Direct steel regime (stainless), 50% from Jun 2025."
+Finland,OMXH25,STERV,Stora Enso,Materials,lumber,Treated,"Producer, protected",,Sawn softwood timber covered (10% from Oct 2025).
+Finland,OMXH25,UPM,UPM-Kymmene,Materials,lumber,Treated,"Producer, protected",,Sawn softwood timber covered (10% from Oct 2025).
+Finland,OMXH25,VALMT,Valmet,Industrials,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+Finland,OMXH25,WRT1V,Wärtsilä,Industrials,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+Denmark,OMXC25,MAERSK B,A.P. Møller-Mærsk,Industrial Goods and Services,none,Control,,,Service. No goods tariff exposure.
+Denmark,OMXC25,DSV,DSV,Industrial Goods and Services,none,Control,,,Service. No goods tariff exposure.
+Denmark,OMXC25,FLS,FLSmidth,Construction and Materials,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+Denmark,OMXC25,ISS,ISS,Industrial Goods and Services,none,Control,,,Service. No goods tariff exposure.
+Denmark,OMXC25,NKT,NKT,Industrial Goods and Services,copper,Treated,"User, cost",,Power cable maker buying copper; copper derivatives 50% from Aug 2025.
+Denmark,OMXC25,ROCK B,Rockwool,Construction and Materials,none,Control,,,Stone wool insulation not covered.
+Denmark,OMXC25,VWS,Vestas Wind Systems,Energy (wind turbines),wind,Control,,,"Wind turbines: investigated, no tariff imposed."
+Belgium,BEL 20,ACKB,Ackermans & van Haaren,Industrials,none,Control,,,Service. No goods tariff exposure.
+Luxembourg,BEL 20,APAM,Aperam,Basic Materials,steel,Treated,"Producer, protected",,"Direct steel regime (stainless), 50% from Jun 2025."
+Belgium,BEL 20,AZE,Azelis,Industrials,none,Control,,,"Distributes chemicals, not covered metal products."
+Belgium,BEL 20,SOLB,Solvay,Basic Materials,none,Control,,,Chemicals not covered by any Section 232 action.
+Belgium,BEL 20,SYENS,Syensqo,Basic Materials,none,Control,,,Chemicals not covered by any Section 232 action.
+Belgium,BEL 20,UMI,Umicore,Basic Materials,none,Control,,,Battery materials and precious metals not covered.
+Norway,OBX,KOG,Kongsberg Gruppen,diversified industrials,aerospace,Control,,,"Investigated under Section 232, no duty imposed"
+Norway,OBX,NHY,Norsk Hydro,aluminum,aluminium,Treated,"Producer, protected",,Primary aluminium producer. Directly covered.
+Norway,OBX,TOM,Tomra Systems,machinery: industrial,robotics,Control,,,"Robotics/industrial machinery: investigated, no tariff (Procl. 11077, 28 Oct 2026); 180-day talks."
+Norway,OBX,NAS,Norwegian Air Shuttle,airlines,none,Control,,,Service. No goods tariff exposure.
+Norway,OBX,WAWI,Wallenius Wilhelmsen,marine transportation,none,Control,,,Service. No goods tariff exposure.
+Norway,OBX,HAUTO,Höegh Autoliners,marine transportation,none,Control,,,Service. No goods tariff exposure.
+Norway,OBX,MPCC,MPC Container Ships,marine transportation,none,Control,,,Service. No goods tariff exposure.
