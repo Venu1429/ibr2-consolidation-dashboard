@@ -328,7 +328,7 @@ def style(fig, h=420, legend=True):
         font=dict(family="Inter, sans-serif", color=INK, size=13),
         margin=dict(t=56, b=20, l=18, r=24), hoverlabel=dict(bgcolor="white", font_family="Inter"),
         legend=dict(orientation="h", y=1.0, yanchor="bottom", x=.98, xanchor="right", bgcolor="rgba(0,0,0,0)", title_text="") if legend else None,
-        showlegend=legend, transition=dict(duration=700, easing="cubic-in-out"))
+        showlegend=legend)
     fig.update_xaxes(gridcolor="#EFE8DC", zeroline=False)
     fig.update_yaxes(gridcolor="#EFE8DC", zeroline=False)
     return fig
